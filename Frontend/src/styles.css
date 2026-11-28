@@ -587,3 +587,246 @@ select:focus, input:focus, textarea:focus { border-color: #8179e4 !important; bo
     grid-template-columns: 1fr;
   }
 }
+
+
+/* =================================
+   SUPPORTDESK - DARK THEME
+================================= */
+
+:root {
+  color-scheme: dark;
+  color: #e5e7eb;
+  background: #0b1120;
+}
+
+body {
+  background: #0b1120;
+  color: #e5e7eb;
+}
+
+/* Main layout */
+.app-shell {
+  background: #0b1120;
+}
+
+.main-content {
+  color: #e5e7eb;
+}
+
+/* Navbar */
+.navbar {
+  background: #111827;
+  border-bottom-color: #263247;
+}
+
+.nav-link {
+  color: #9ca3af;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  background: #252044;
+  color: #a99cff;
+}
+
+.brand-accent {
+  color: #a99cff;
+}
+
+/* Headings and text */
+.page-heading h1,
+.ticket-card h2,
+.empty-state h3,
+.not-found h1,
+.form-section-title h2,
+.detail-card-heading h2,
+.admin-dashboard-card h2,
+.assignment-ticket-info h2 {
+  color: #f3f4f6;
+}
+
+.muted,
+.ticket-card p,
+.form-section-title p,
+.assignment-ticket-info p {
+  color: #9ca3af;
+}
+
+/* Dashboard statistics */
+.stat-card,
+.ticket-card,
+.form-card,
+.detail-card,
+.auth-card,
+.empty-state,
+.not-found,
+.admin-dashboard-card,
+.assignment-card {
+  background: #151e30;
+  border-color: #28364d;
+  color: #e5e7eb;
+}
+
+.stat-card strong {
+  color: #f9fafb;
+}
+
+.ticket-card:hover,
+.admin-dashboard-card:hover {
+  border-color: #7568df;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* Search and filters */
+.search-box {
+  background: #111827;
+  border-color: #334155;
+  color: #9ca3af;
+}
+
+.search-box input {
+  color: #f3f4f6;
+}
+
+.list-toolbar select,
+.field input,
+.field select,
+.field textarea,
+.form-group input,
+.assignment-controls select,
+.user-management-toolbar select,
+.users-table select {
+  background: #111827;
+  color: #e5e7eb;
+  border-color: #334155;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #64748b;
+}
+
+/* Forms */
+.field,
+.form-group label {
+  color: #d1d5db;
+}
+
+.form-section-title,
+.form-actions {
+  border-color: #28364d;
+}
+
+.detail-description {
+  color: #cbd5e1;
+}
+
+.detail-divider {
+  background: #28364d;
+}
+
+.property strong {
+  color: #e5e7eb;
+}
+
+/* Authentication */
+.auth-card > p {
+  color: #9ca3af;
+}
+
+.auth-card {
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.3);
+}
+
+/* Buttons */
+.secondary-button {
+  background: #273449;
+  color: #e5e7eb;
+}
+
+.secondary-button:hover {
+  background: #35445d;
+}
+
+.logout-button {
+  background: #1e293b;
+  color: #e5e7eb;
+  border-color: #334155;
+}
+
+.logout-button:hover {
+  background: #334155;
+}
+
+/* User information */
+.user-name {
+  color: #f3f4f6;
+}
+
+.user-role {
+  color: #9ca3af;
+}
+
+/* Admin dashboard */
+.admin-dashboard-card {
+  border-color: #28364d;
+}
+
+.admin-dashboard-card p,
+.user-management-header p,
+.assignment-header p {
+  color: #9ca3af;
+}
+
+/* User management table */
+.users-table-wrapper {
+  border-color: #28364d;
+}
+
+.users-table th,
+.users-table td {
+  border-bottom-color: #28364d;
+  color: #d1d5db;
+}
+
+.users-table th {
+  background: #1e293b;
+}
+
+.users-table tr:hover td {
+  background: #1c2940;
+}
+
+/* Assignment page */
+.assignment-controls label,
+.current-assignment {
+  color: #d1d5db;
+}
+
+.assignment-toolbar button {
+  background: #1e293b;
+  color: #e5e7eb;
+  border-color: #334155;
+}
+
+/* Footer */
+.footer {
+  background: #111827;
+  border-top-color: #263247;
+  color: #9ca3af;
+}
+
+/* Focus states */
+select:focus,
+input:focus,
+textarea:focus {
+  border-color: #8b7cf6 !important;
+  box-shadow: 0 0 0 3px rgba(139, 124, 246, 0.15);
+}
+
+/* Mobile */
+@media (max-width: 650px) {
+  .navbar {
+    background: #111827;
+  }
+}
