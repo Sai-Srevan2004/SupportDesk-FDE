@@ -1,9 +1,8 @@
-
 fastapi[standard]>=0.115
 pydantic[email]>=2.7
 sqlalchemy
-pymysql
 python-dotenv
 alembic
 PyJWT
 pwdlib[argon2]
+psycopg[binary]
